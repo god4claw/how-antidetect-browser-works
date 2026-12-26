@@ -48,6 +48,7 @@
 - **[Источники](references.md)** — спецификации, документация движков и вендоров, исследования, версии и даты проверки.
 - **[Эксперименты](../experiments/README.md)** — стенд `profile-boundaries`: протокол, сырые JSON, скрипты, сводка, ограничения.
 - **[Лицензия](../LICENSE)** — CC BY 4.0.
+- **Соседние разборы** — [как антифрод детектит отпечаток браузера](https://github.com/god4claw/how-fingerprint-detection-works) · [как антифрод детектит прокси](https://github.com/god4claw/how-proxy-detection-works).
 
 ---
 
