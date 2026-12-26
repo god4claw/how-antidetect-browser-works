@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 850" width="480" height="850" role="img" aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">Схема: анатомия антидетект-профиля</title>
+  <desc id="diagram-desc">Менеджер создаёт два профиля. У каждого свои хранилище, паспорт устройства с зерном и сетевой выход. Но оба работают на одном движке, одной операционной системе и одном железе. Изоляция хранилищ не делает отпечатки разными: паспорт должен быть согласован на всех слоях, а сеть привязана к профилю.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path class="head" d="M 0 0 L 10 5 L 0 10 z"/>
+    </marker>
+    <style>
+      .bg { fill: #ffffff; }
+      .card { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }
+      .plain { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.5; }
+      .shared { fill: #fff8c5; stroke: #d4a72c; stroke-width: 1.5; }
+      .accent { fill: #ddf4ff; stroke: #54aeff; stroke-width: 1.5; }
+      .h { font: 700 22px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #1f2328; }
+      .lead { font: 400 15px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #59636e; }
+      .card-h { font: 700 18px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #1f2328; }
+      .sub { font: 400 13.5px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #59636e; }
+      .mono { font: 500 14.5px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; fill: #1f2328; }
+      .note { font: 400 15px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #59636e; }
+      .lbl { font: 600 12.5px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; fill: #59636e; }
+      .flow { stroke: #59636e; stroke-width: 1.8; fill: none; }
+      .head { fill: #59636e; }
+      .dash { stroke: #d0d7de; stroke-width: 1; stroke-dasharray: 4 4; }
+      .warn { fill: #9a6700; font-weight: 700; }
+      .red { fill: #cf222e; font-weight: 700; }
+      .blue { fill: #0969da; font-weight: 700; }
+
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #0d1117; }
+        .card { fill: #161b22; stroke: #30363d; }
+        .plain { fill: #0d1117; stroke: #30363d; }
+        .shared { fill: #2b2110; stroke: #9e6a03; }
+        .accent { fill: #0c2d4a; stroke: #1f6feb; }
+        .h, .card-h, .mono { fill: #e6edf3; }
+        .lead, .sub, .note, .lbl { fill: #9198a1; }
+        .flow { stroke: #9198a1; }
+        .head { fill: #9198a1; }
+        .dash { stroke: #30363d; }
+        .warn { fill: #e3b341; }
+        .red { fill: #f85149; }
+        .blue { fill: #79c0ff; }
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="480" height="850"/>
+
+  <text class="h" x="32" y="46">Анатомия антидетект-профиля</text>
+  <text class="lead" x="32" y="72">Один хост. Два профиля. Один субстрат.</text>
+
+  <!-- Control plane -->
+  <rect class="card" x="32" y="98" width="416" height="86" rx="12"/>
+  <text class="card-h" x="52" y="127">Менеджер профилей</text>
+  <text class="sub" x="52" y="148">реестр · генератор паспорта · прокси · запуск</text>
+  <text class="sub" x="52" y="167">кто получит какое хранилище и какое зерно</text>
+
+  <line class="flow" x1="240" y1="184" x2="240" y2="207" marker-end="url(#arrow)"/>
+
+  <!-- Profile A -->
+  <rect class="plain" x="32" y="214" width="198" height="248" rx="12"/>
+  <circle cx="55" cy="239" r="9" fill="#1a7f37"/>
+  <text class="card-h" x="72" y="245">Профиль A</text>
+  <text class="lbl" x="50" y="270">ХРАНИЛИЩЕ</text>
+  <text class="mono" x="50" y="291">cookie jar A</text>
+  <rect class="accent" x="46" y="305" width="170" height="86" rx="8"/>
+  <text class="lbl" x="58" y="324">ПАСПОРТ · ЗЕРНО α</text>
+  <text class="mono" x="58" y="344">canvas · WebGL</text>
+  <text class="mono" x="58" y="362">audio · шрифты</text>
+  <text class="mono" x="58" y="380">экран · время</text>
+  <text class="lbl" x="50" y="413">СЕТЬ</text>
+  <text class="mono" x="50" y="434">exit A · свой DNS</text>
+  <text class="sub" x="50" y="454">локаль и пояс — под exit</text>
+
+  <!-- Profile B -->
+  <rect class="plain" x="250" y="214" width="198" height="248" rx="12"/>
+  <circle cx="273" cy="239" r="9" fill="#8250df"/>
+  <text class="card-h" x="290" y="245">Профиль B</text>
+  <text class="lbl" x="268" y="270">ХРАНИЛИЩЕ</text>
+  <text class="mono" x="268" y="291">cookie jar B</text>
+  <rect class="accent" x="264" y="305" width="170" height="86" rx="8"/>
+  <text class="lbl" x="276" y="324">ПАСПОРТ · ЗЕРНО β</text>
+  <text class="mono" x="276" y="344">canvas · WebGL</text>
+  <text class="mono" x="276" y="362">audio · шрифты</text>
+  <text class="mono" x="276" y="380">экран · время</text>
+  <text class="lbl" x="268" y="413">СЕТЬ</text>
+  <text class="mono" x="268" y="434">exit B · свой DNS</text>
+  <text class="sub" x="268" y="454">локаль и пояс — под exit</text>
+
+  <text class="lbl" x="240" y="478" text-anchor="middle">САЙТ ВИДИТ ПАСПОРТ + ВЫХОД, А НЕ «ПРОФИЛЬ №2»</text>
+
+  <!-- Shared substrate -->
+  <rect class="shared" x="32" y="500" width="416" height="130" rx="12"/>
+  <text class="card-h" x="52" y="531">Общий субстрат — не изолирован</text>
+  <text class="sub" x="52" y="553">один бинарник и одна сборка Chromium</text>
+  <text class="mono" x="52" y="580">ОС · GPU · драйверы · шрифты · голоса</text>
+  <text class="sub" x="52" y="603">сеть: TCP/TLS-стек и реальный exit — у каждого свои</text>
+
+  <line class="flow" x1="240" y1="630" x2="240" y2="650" marker-end="url(#arrow)"/>
+
+  <!-- Outcome -->
+  <rect class="card" x="32" y="656" width="416" height="66" rx="12"/>
+  <text class="card-h" x="52" y="682">Внутри профиля всё сходится</text>
+  <text class="sub" x="52" y="704">Изоляция хранилища ≠ новый отпечаток.</text>
+
+  <line class="dash" x1="32" y1="750" x2="448" y2="750"/>
+  <text class="note" x="32" y="775"><tspan class="red">Изоляция</tspan> делит историю. <tspan class="blue">Подмена</tspan> создаёт признаки.</text>
+  <text class="note" x="32" y="799"><tspan class="warn">Привязка к сети</tspan> не даёт им разойтись.</text>
+  <text class="note" x="32" y="823">Всё вместе — профиль.</text>
+</svg>

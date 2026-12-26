@@ -1,0 +1,14 @@
+{
+  "name": "profile-boundaries",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Experiment for how-antidetect-browser-works: storage isolation is not fingerprint substitution.",
+  "type": "module",
+  "scripts": {
+    "collect": "node collect.mjs",
+    "report": "node report.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.60.0"
+  }
+}

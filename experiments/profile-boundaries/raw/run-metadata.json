@@ -1,0 +1,43 @@
+{
+  "collectedAt": "2026-12-26T14:52:43.773Z",
+  "node": "v24.22.0",
+  "os": "win32 10.0.19045 x64",
+  "playwrightCore": "1.60.0",
+  "browserChannel": "chrome",
+  "headless": true,
+  "origin": "local loopback only",
+  "contextOptions": {
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "screen": {
+      "width": 1920,
+      "height": 1080
+    },
+    "deviceScaleFactor": 1,
+    "locale": "en-US",
+    "timezoneId": "America/New_York",
+    "colorScheme": "light",
+    "reducedMotion": "no-preference"
+  },
+  "markers": {
+    "alpha": "alpha",
+    "beta": "beta"
+  },
+  "note": "Метки alpha/beta — тестовые строки. Хеши и идентификаторы — эфемерные значения стенда, не персональные данные.",
+  "chromeVersion": "159.0.8154.113",
+  "digests": {
+    "context-alpha": "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c",
+    "context-beta": "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c",
+    "profile-alpha": "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c",
+    "profile-beta": "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c"
+  },
+  "firstLaunchDigests": {
+    "profile-alpha": "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c",
+    "profile-beta": "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c"
+  },
+  "uniqueDigests": [
+    "097d526e86c715631bc028f060e41db3f400b0d68ab4f37d71989802966c847c"
+  ]
+}
